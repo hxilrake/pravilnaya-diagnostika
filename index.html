@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<!-- TODO — подтвердить у заказчика до продакшена (в демо не выдумано, но требует сверки):
+     1. Точный список услуг: компьютерная диагностика, инжектор, чистка форсунок,
+        электрика двигателя, проверка перед покупкой — так ли? Карбюраторы делаете?
+     2. Цены — в демо НЕ указаны нигде, везде «уточняйте по телефону».
+     3. Марки/типы авто, с которыми работаете.
+     4. Есть ли WhatsApp на номере +7 902 875-87-97 (в демо кнопки WhatsApp нет).
+     5. Реальные фото бокса/оборудования (в демо только графика).
+     6. Отзывы в блоке «Отзывы» ПЕРЕФРАЗИРОВАНЫ по мотивам реальных с 2ГИС/Фламп —
+        заменить на реальные цитаты с согласия авторов или оставить как есть с пометкой.
+     7. Рейтинги: Google 4.9 (36 отзывов), 2ГИС 5.0 (17 оценок) — проверено 09.07.2026,
+        перепроверить вручную перед публикацией.
+     8. Номер счётчика Яндекс.Метрики (заготовка закомментирована ниже, id XXXXXX).
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Правильная диагностика — компьютерная диагностика автомобилей в Екатеринбурге</title>
+<meta name="description" content="Автосервис «Правильная диагностика» в Екатеринбурге: находим причину неисправности, а не меняем детали наугад. Компьютерная диагностика, ремонт инжектора, электрика двигателя. Армавирская, 20. Запись по телефону +7 902 875-87-97.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Правильная диагностика — находим причину поломки, а не меняем детали наугад">
+<meta property="og:description" content="Компьютерная диагностика и ремонт инжекторных систем в Екатеринбурге. Google 4.9 · 2ГИС 5.0. Армавирская, 20. Запись: +7 902 875-87-97.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B5BFF'/%3E%3Cpolyline points='5,16 11,16 13,9 17,23 19,16 27,16' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Правильная диагностика",
+  "description": "Компьютерная диагностика автомобилей, диагностика и ремонт инжекторных систем, поиск неисправностей электрики двигателя.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Армавирская, 20, 1 этаж",
+    "addressLocality": "Екатеринбург",
+    "addressCountry": "RU"
+  },
+  "telephone": "+79028758797",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "10:00", "closes": "20:00", "description": "По предварительной записи" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "36"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Сколько стоит диагностика?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Стоимость зависит от симптомов и объёма проверки — назовём её по телефону до записи. Сначала вы получаете вердикт с причиной, ремонт — только после согласования." }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужно ли записываться заранее?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Да, приём по записи — так вы не ждёте в очереди. Будни с 10:00 до 20:00, в субботу и воскресенье принимаем по предварительной записи." }
+    },
+    {
+      "@type": "Question",
+      "name": "Что я получу по итогам диагностики?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Названную причину неисправности и понятное объяснение, что с ней делать. Ничего не меняем без вашего согласия." }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли проверить машину перед покупкой?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Да, проверяем автомобиль перед покупкой. Формат и детали уточняйте по телефону." }
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --bg:#F7F8FA;
+  --ink:#16181D;
+  --muted:#5C6470;
+  --panel:#FFFFFF;
+  --line:#E3E7EE;
+  --accent:#1B5BFF;
+  --accent-dark:#1246C9;
+  --accent-soft:#EBF1FF;
+  --ok:#0E9F6E;
+  --ok-soft:#E7F6F0;
+  --radius:14px;
+  --header-h:64px;
+  --font-main:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+body{
+  margin:0;
+  font-family:var(--font-main);
+  font-size:16px;line-height:1.6;
+  color:var(--ink);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+section{scroll-margin-top:calc(var(--header-h) + 12px)}
+
+.container{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+
+.mono{font-family:var(--font-mono)}
+
+/* ---------- кнопки ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 26px;border-radius:12px;
+  font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;
+  border:1.5px solid transparent;cursor:pointer;
+  transition:background .18s,border-color .18s,transform .12s;
+}
+.btn:active{transform:translateY(1px)}
+.btn--primary{background:var(--accent);color:#fff}
+.btn--primary:hover{background:var(--accent-dark)}
+.btn--ghost{background:var(--panel);color:var(--ink);border-color:var(--line)}
+.btn--ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn svg{flex:none}
+
+/* ---------- шапка ---------- */
+.header{
+  position:sticky;top:0;z-index:50;height:var(--header-h);
+  background:rgba(247,248,250,.85);backdrop-filter:blur(10px);
+  border-bottom:1px solid transparent;
+  transition:border-color .2s,background .2s;
+}
+.header.is-scrolled{background:rgba(255,255,255,.92);border-bottom-color:var(--line)}
+.header__inner{height:var(--header-h);display:flex;align-items:center;gap:20px}
+.header__logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:17px;letter-spacing:-.01em}
+.header__logo-mark{width:34px;height:34px;flex:none}
+.header__nav{display:none;gap:26px;margin-left:auto}
+.header__nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
+.header__nav a:hover{color:var(--accent)}
+.header__phone{display:none;margin-left:auto;text-decoration:none;color:var(--ink);font-weight:700;font-family:var(--font-mono);font-size:15px}
+.header__phone:hover{color:var(--accent)}
+.header__cta{display:none;padding:10px 18px;font-size:15px}
+@media (min-width:760px){
+  .header__nav{display:flex}
+  .header__phone{display:inline-flex;margin-left:0}
+  .header__cta{display:inline-flex}
+}
+
+/* ---------- хиро ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:56px 0 64px;
+  background:
+    linear-gradient(180deg,rgba(27,91,255,.045),rgba(27,91,255,0) 60%),
+    repeating-linear-gradient(0deg,rgba(22,24,29,.035) 0 1px,transparent 1px 44px),
+    repeating-linear-gradient(90deg,rgba(22,24,29,.035) 0 1px,transparent 1px 44px),
+    var(--bg);
+}
+.hero__badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--panel);border:1px solid var(--line);border-radius:999px;
+  padding:7px 14px;font-family:var(--font-mono);font-size:13px;font-weight:600;color:var(--ink);
+}
+.badge__dot{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
+.badge--star svg{color:#E8A200}
+.hero__title{
+  margin:0 0 16px;font-weight:800;letter-spacing:-.025em;
+  font-size:clamp(30px,6.4vw,52px);line-height:1.12;max-width:17ch;
+}
+.hero__title em{font-style:normal;color:var(--accent)}
+.hero__subtitle{margin:0 0 30px;max-width:52ch;font-size:clamp(16px,2.4vw,19px);color:var(--muted)}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.hero__facts{display:flex;flex-wrap:wrap;gap:10px 28px;padding:0;margin:0;list-style:none}
+.hero__fact{display:flex;align-items:center;gap:9px;font-family:var(--font-mono);font-size:13.5px;color:var(--muted)}
+.hero__fact svg{color:var(--accent);flex:none}
+
+/* ---------- разделитель-«сигнал» ---------- */
+.pulse{display:flex;justify-content:center;padding:8px 0;color:var(--accent);opacity:.9}
+.pulse svg{width:min(560px,86%);height:36px}
+
+/* ---------- общее для секций ---------- */
+.section{padding:64px 0}
+.section--alt{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section__label{
+  display:inline-block;margin-bottom:12px;
+  font-family:var(--font-mono);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);
+}
+.section__title{margin:0 0 14px;font-weight:800;letter-spacing:-.02em;font-size:clamp(24px,4.6vw,36px);line-height:1.18}
+.section__lead{margin:0 0 36px;max-width:58ch;color:var(--muted)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.is-visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+/* ---------- протокол ---------- */
+.protocol{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;max-width:760px;
+  box-shadow:0 14px 40px -22px rgba(22,24,29,.18);
+}
+.protocol__head{
+  display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;
+  padding:16px 22px;border-bottom:1px dashed var(--line);
+  font-family:var(--font-mono);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+}
+.protocol__head strong{color:var(--ink);font-weight:600}
+.protocol__list{margin:0;padding:0;list-style:none}
+.protocol__step{
+  display:grid;grid-template-columns:auto 1fr;gap:4px 16px;
+  padding:18px 22px;border-bottom:1px dashed var(--line);
+}
+.protocol__step:last-child{border-bottom:none}
+.protocol__num{
+  grid-row:span 2;align-self:start;
+  font-family:var(--font-mono);font-weight:600;font-size:14px;color:var(--accent);
+  background:var(--accent-soft);border-radius:8px;padding:6px 9px;margin-top:2px;
+}
+.protocol__step-title{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:700;font-size:16.5px}
+.protocol__step-desc{margin:0;color:var(--muted);font-size:15px}
+.protocol__status{
+  font-family:var(--font-mono);font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  padding:3px 9px;border-radius:6px;
+}
+.protocol__status--ok{background:var(--ok-soft);color:var(--ok)}
+.protocol__status--main{background:var(--accent-soft);color:var(--accent)}
+.protocol__foot{
+  display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+  padding:16px 22px;background:var(--bg);
+  font-family:var(--font-mono);font-size:13px;color:var(--muted);
+}
+.protocol__foot strong{color:var(--ok);font-weight:600}
+
+/* ---------- услуги ---------- */
+.services__grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:640px){.services__grid{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.services__grid{grid-template-columns:repeat(3,1fr)}}
+.service{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:flex;flex-direction:column;gap:10px;
+  transition:border-color .18s,box-shadow .18s;
+}
+.service:hover{border-color:var(--accent);box-shadow:0 10px 30px -18px rgba(27,91,255,.35)}
+.service__icon{
+  width:44px;height:44px;border-radius:11px;background:var(--accent-soft);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;
+}
+.service__title{margin:0;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.service__desc{margin:0;color:var(--muted);font-size:14.5px}
+.services__note{
+  margin-top:22px;display:flex;gap:10px;align-items:flex-start;
+  font-size:14px;color:var(--muted);max-width:60ch;
+}
+.services__note svg{color:var(--accent);flex:none;margin-top:2px}
+
+/* ---------- почему к нам ---------- */
+.why__grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:640px){.why__grid{grid-template-columns:1fr 1fr}}
+.why__item{
+  display:flex;gap:16px;align-items:flex-start;
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+}
+.why__check{
+  width:34px;height:34px;flex:none;border-radius:50%;
+  background:var(--ok-soft);color:var(--ok);
+  display:flex;align-items:center;justify-content:center;
+}
+.why__title{margin:0 0 4px;font-size:16.5px;font-weight:700}
+.why__text{margin:0;color:var(--muted);font-size:14.5px}
+
+/* ---------- отзывы ---------- */
+.reviews__grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:840px){.reviews__grid{grid-template-columns:repeat(3,1fr)}}
+.review{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;margin:0;display:flex;flex-direction:column;gap:14px;
+}
+.review__stars{display:flex;gap:3px;color:#E8A200}
+.review__text{margin:0;font-size:15px;color:var(--ink)}
+.review__author{font-family:var(--font-mono);font-size:13px;color:var(--muted);font-style:normal}
+.reviews__source{margin-top:20px;font-size:13.5px;color:var(--muted)}
+.reviews__source a{color:var(--accent)}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:760px}
+.faq__item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:10px;overflow:hidden;
+}
+.faq__item[open]{border-color:var(--accent)}
+.faq__q{
+  padding:17px 20px;cursor:pointer;font-weight:700;font-size:16px;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;list-style:none;
+}
+.faq__q::-webkit-details-marker{display:none}
+.faq__q::after{
+  content:"+";flex:none;width:26px;height:26px;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;font-weight:600;font-family:var(--font-mono);
+  transition:transform .2s;
+}
+.faq__item[open] .faq__q::after{content:"–"}
+.faq__a{padding:0 20px 18px;color:var(--muted);font-size:15px}
+.faq__a p{margin:0}
+
+/* ---------- контакты ---------- */
+.contacts__grid{display:grid;gap:24px;grid-template-columns:1fr}
+@media (min-width:840px){.contacts__grid{grid-template-columns:1fr 1fr;align-items:stretch}}
+.contacts__list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:18px}
+.contacts__item{display:flex;gap:14px;align-items:flex-start}
+.contacts__icon{
+  width:40px;height:40px;flex:none;border-radius:10px;
+  background:var(--accent-soft);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;
+}
+.contacts__label{margin:0 0 2px;font-family:var(--font-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.contacts__value{margin:0;font-size:16px;font-weight:600}
+.contacts__value a{color:var(--ink);text-decoration:none}
+.contacts__value a:hover{color:var(--accent)}
+.contacts__hint{margin:2px 0 0;font-size:13.5px;color:var(--muted);font-weight:400}
+.contacts__maps{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.contacts__maps .btn{padding:11px 18px;font-size:14.5px}
+.map-placeholder{
+  position:relative;min-height:260px;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);background:var(--panel);
+}
+.map-placeholder svg{position:absolute;inset:0;width:100%;height:100%}
+.map-placeholder__note{
+  position:absolute;left:50%;bottom:14px;transform:translateX(-50%);
+  background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:999px;
+  padding:6px 14px;font-family:var(--font-mono);font-size:12px;color:var(--muted);white-space:nowrap;
+}
+
+/* ---------- финальный CTA ---------- */
+.final{
+  background:linear-gradient(135deg,#173FBB,var(--accent));
+  color:#fff;text-align:center;padding:72px 0;
+}
+.final__title{margin:0 0 12px;font-weight:800;letter-spacing:-.02em;font-size:clamp(24px,4.8vw,38px);line-height:1.2}
+.final__text{margin:0 auto 28px;max-width:46ch;color:rgba(255,255,255,.82);font-size:17px}
+.final__phone{
+  display:inline-block;margin-bottom:22px;text-decoration:none;color:#fff;
+  font-family:var(--font-mono);font-weight:600;font-size:clamp(24px,5.4vw,36px);letter-spacing:.01em;
+}
+.final__phone:hover{text-decoration:underline}
+.final .btn--light{background:#fff;color:var(--accent-dark)}
+.final .btn--light:hover{background:#EAF0FF}
+.final__hours{margin:20px 0 0;font-family:var(--font-mono);font-size:13px;color:rgba(255,255,255,.7)}
+
+/* ---------- футер ---------- */
+.footer{padding:28px 0 110px;color:var(--muted);font-size:13.5px}
+@media (min-width:760px){.footer{padding-bottom:32px}}
+.footer__inner{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.footer a{color:var(--muted)}
+
+/* ---------- мобильный callbar ---------- */
+.callbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);
+}
+.callbar .btn{width:100%;font-size:16.5px;padding:15px 20px}
+@media (min-width:760px){.callbar{display:none}}
+</style>
+</head>
+<body>
+
+<!-- ===== шапка ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="header__logo" href="#top" aria-label="Правильная диагностика — на главную">
+      <svg class="header__logo-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1B5BFF"/><polyline points="5,16 11,16 13,9 17,23 19,16 27,16" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Правильная диагностика
+    </a>
+    <nav class="header__nav" aria-label="Основная навигация">
+      <a href="#protocol">Как мы работаем</a>
+      <a href="#services">Услуги</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="header__phone" href="tel:+79028758797" data-goal="call_header">+7 902 875-87-97</a>
+    <a class="btn btn--primary header__cta" href="tel:+79028758797" data-goal="call_header_btn">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== хиро ===== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__badges">
+      <span class="badge badge--star">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        4.9 Google · 36 отзывов
+      </span>
+      <span class="badge badge--star">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        5.0 2ГИС · 17 оценок
+      </span>
+      <span class="badge"><span class="badge__dot" aria-hidden="true"></span>Работаем по записи</span>
+    </div>
+    <h1 class="hero__title">Находим <em>причину</em> поломки, а не меняем детали наугад</h1>
+    <p class="hero__subtitle">Компьютерная диагностика и ремонт инжекторных систем в Екатеринбурге. Сначала точный вердикт — потом ремонт, и только по согласованию с вами.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="tel:+79028758797" data-goal="call_hero">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Записаться на диагностику
+      </a>
+      <a class="btn btn--ghost" href="#protocol">Как проходит диагностика</a>
+    </div>
+    <ul class="hero__facts">
+      <li class="hero__fact">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Армавирская, 20 · 1 этаж
+      </li>
+      <li class="hero__fact">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Пн–пт 10:00–20:00 · сб–вс по записи
+      </li>
+    </ul>
+  </div>
+</section>
+
+<div class="pulse" aria-hidden="true">
+  <svg viewBox="0 0 600 40" fill="none" preserveAspectRatio="xMidYMid meet"><polyline points="0,20 210,20 240,20 252,6 266,34 278,20 330,20 342,12 352,28 362,20 600,20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+
+<!-- ===== протокол диагностики ===== -->
+<section class="section" id="protocol">
+  <div class="container">
+    <span class="section__label">Как мы работаем</span>
+    <h2 class="section__title">Протокол диагностики</h2>
+    <p class="section__lead">Каждая машина проходит один и тот же путь — от симптомов до названной причины. Ремонт начинается только после вашего «да».</p>
+
+    <div class="protocol reveal">
+      <div class="protocol__head">
+        <strong>Протокол диагностики</strong>
+        <span>Образец · Правильная диагностика</span>
+      </div>
+      <ol class="protocol__list">
+        <li class="protocol__step">
+          <span class="protocol__num mono" aria-hidden="true">01</span>
+          <span class="protocol__step-title">Опрос симптомов <span class="protocol__status protocol__status--ok">выполнено</span></span>
+          <p class="protocol__step-desc">Слушаем вас: когда появилось, при каких условиях проявляется, что уже делали.</p>
+        </li>
+        <li class="protocol__step">
+          <span class="protocol__num mono" aria-hidden="true">02</span>
+          <span class="protocol__step-title">Подключение сканера <span class="protocol__status protocol__status--ok">выполнено</span></span>
+          <p class="protocol__step-desc">Считываем ошибки и параметры работы систем в реальном времени.</p>
+        </li>
+        <li class="protocol__step">
+          <span class="protocol__num mono" aria-hidden="true">03</span>
+          <span class="protocol__step-title">Проверка датчиков и цепей <span class="protocol__status protocol__status--ok">выполнено</span></span>
+          <p class="protocol__step-desc">Не верим кодам ошибок на слово — проверяем показания и проводку по подозрительным узлам.</p>
+        </li>
+        <li class="protocol__step">
+          <span class="protocol__num mono" aria-hidden="true">04</span>
+          <span class="protocol__step-title">Вердикт с причиной <span class="protocol__status protocol__status--main">главный этап</span></span>
+          <p class="protocol__step-desc">Называем конкретную причину неисправности и объясняем её простыми словами.</p>
+        </li>
+        <li class="protocol__step">
+          <span class="protocol__num mono" aria-hidden="true">05</span>
+          <span class="protocol__step-title">Согласование работ <span class="protocol__status protocol__status--ok">только с вами</span></span>
+          <p class="protocol__step-desc">Обсуждаем, что действительно нужно менять, а что — нет. Решение за вами.</p>
+        </li>
+      </ol>
+      <div class="protocol__foot">
+        <span><strong>✓</strong> Ничего не меняем без согласования</span>
+        <a class="btn btn--primary" href="tel:+79028758797" data-goal="call_protocol">Записаться</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== услуги ===== -->
+<section class="section section--alt" id="services">
+  <div class="container">
+    <span class="section__label">Услуги</span>
+    <h2 class="section__title">Чем занимаемся</h2>
+    <p class="section__lead">Специализация — «мозги» и топливная система двигателя: там, где важно сначала правильно поставить диагноз.</p>
+
+    <div class="services__grid">
+      <article class="service reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 11h2l1.5-3 3 6 1.5-3h2"/><path d="M9 22h6"/><path d="M12 18v4"/></svg>
+        </div>
+        <h3 class="service__title">Компьютерная диагностика</h3>
+        <p class="service__desc">Считываем ошибки, анализируем параметры и находим источник проблемы, а не только её симптом.</p>
+      </article>
+      <article class="service reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+        </div>
+        <h3 class="service__title">Диагностика и ремонт инжектора</h3>
+        <p class="service__desc">Система впрыска, датчики, топливоподача — проверяем и приводим в порядок.</p>
+      </article>
+      <article class="service reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6"/><path d="M8 8h8l-1 5H9L8 8z"/><path d="M10 13c0 4-2 5-2 8h8c0-3-2-4-2-8"/></svg>
+        </div>
+        <h3 class="service__title">Чистка и проверка форсунок</h3>
+        <p class="service__desc">Возвращаем нормальный распыл и ровную работу двигателя.</p>
+      </article>
+      <article class="service reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <h3 class="service__title">Электрика двигателя</h3>
+        <p class="service__desc">Поиск неисправностей в проводке, датчиках и цепях управления двигателем.</p>
+      </article>
+      <article class="service reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M8.5 11l1.8 1.8 3.2-3.6"/></svg>
+        </div>
+        <h3 class="service__title">Проверка авто перед покупкой</h3>
+        <p class="service__desc">Поможем понять реальное состояние машины до сделки. Формат и детали — по телефону.</p>
+      </article>
+      <article class="service reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        </div>
+        <h3 class="service__title">Не нашли свою проблему?</h3>
+        <p class="service__desc">Опишите симптомы по телефону — подскажем, к нам ли это, и что стоит проверить.</p>
+      </article>
+    </div>
+
+    <p class="services__note">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+      Стоимость зависит от симптомов и объёма проверки — назовём её по телефону до записи, без сюрпризов на месте.
+    </p>
+  </div>
+</section>
+
+<div class="pulse" aria-hidden="true">
+  <svg viewBox="0 0 600 40" fill="none" preserveAspectRatio="xMidYMid meet"><polyline points="0,20 210,20 240,20 252,6 266,34 278,20 330,20 342,12 352,28 362,20 600,20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+
+<!-- ===== почему к нам ===== -->
+<section class="section" id="why">
+  <div class="container">
+    <span class="section__label">Почему к нам</span>
+    <h2 class="section__title">Честная диагностика вместо «замены наугад»</h2>
+
+    <div class="why__grid">
+      <div class="why__item reveal">
+        <span class="why__check" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <div>
+          <h3 class="why__title">Причину называем до ремонта</h3>
+          <p class="why__text">Сначала вердикт и объяснение, потом работы. Вы понимаете, за что платите.</p>
+        </div>
+      </div>
+      <div class="why__item reveal">
+        <span class="why__check" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <div>
+          <h3 class="why__title">Не навязываем лишнего</h3>
+          <p class="why__text">Об этом чаще всего пишут в отзывах: если менять не нужно — так и скажем.</p>
+        </div>
+      </div>
+      <div class="why__item reveal">
+        <span class="why__check" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <div>
+          <h3 class="why__title">Работаем по записи</h3>
+          <p class="why__text">Ваше время зарезервировано — без очередей и ожидания «когда освободится подъёмник».</p>
+        </div>
+      </div>
+      <div class="why__item reveal">
+        <span class="why__check" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <div>
+          <h3 class="why__title">Выходные — по предварительной записи</h3>
+          <p class="why__text">Сб–вс тоже принимаем с 10:00 до 20:00, если договориться заранее по телефону.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== отзывы ===== -->
+<section class="section section--alt" id="reviews">
+  <div class="container">
+    <span class="section__label">Отзывы</span>
+    <h2 class="section__title">Что говорят клиенты</h2>
+    <p class="section__lead">Google — 4.9 из 5 (36 отзывов), 2ГИС — 5.0 (17 оценок). Ниже — типичные истории из отзывов, пересказанные своими словами.</p>
+
+    <div class="reviews__grid">
+      <figure class="review reveal">
+        <span class="review__stars" aria-label="Оценка 5 из 5">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        </span>
+        <blockquote class="review__text">До этого объехал два сервиса — везде предлагали менять детали «на пробу». Здесь нашли конкретную причину, и она оказалась совсем не там, где искали раньше.</blockquote>
+        <figcaption class="review__author">— Дмитрий</figcaption>
+      </figure>
+      <figure class="review reveal">
+        <span class="review__stars" aria-label="Оценка 5 из 5">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        </span>
+        <blockquote class="review__text">Приятно удивили: посмотрели, объяснили и сказали, что менять ничего не нужно. Редкий случай, когда из сервиса уезжаешь без «списка на сто тысяч».</blockquote>
+        <figcaption class="review__author">— Ольга</figcaption>
+      </figure>
+      <figure class="review reveal">
+        <span class="review__stars" aria-label="Оценка 5 из 5">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2z"/></svg>
+        </span>
+        <blockquote class="review__text">Нашли неисправность, которую до этого нигде не смогли определить. Всё объяснили понятным языком, без запугивания и накруток.</blockquote>
+        <figcaption class="review__author">— Сергей</figcaption>
+      </figure>
+    </div>
+
+    <p class="reviews__source">Полные отзывы — в <a href="https://2gis.ru/ekaterinburg/search/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%2C%20%D0%90%D1%80%D0%BC%D0%B0%D0%B2%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F%2020" target="_blank" rel="noopener">2ГИС</a> и Google Картах.</p>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section" id="faq">
+  <div class="container">
+    <span class="section__label">Вопросы</span>
+    <h2 class="section__title">Частые вопросы</h2>
+
+    <div class="faq">
+      <details class="faq__item reveal">
+        <summary class="faq__q">Сколько стоит диагностика?</summary>
+        <div class="faq__a"><p>Стоимость зависит от симптомов и объёма проверки — назовём её по телефону до записи. Сначала вы получаете вердикт с причиной, ремонт — только после согласования.</p></div>
+      </details>
+      <details class="faq__item reveal">
+        <summary class="faq__q">Нужно ли записываться заранее?</summary>
+        <div class="faq__a"><p>Да, приём по записи — так вы не ждёте в очереди. Будни с 10:00 до 20:00, в субботу и воскресенье принимаем по предварительной записи.</p></div>
+      </details>
+      <details class="faq__item reveal">
+        <summary class="faq__q">Что я получу по итогам диагностики?</summary>
+        <div class="faq__a"><p>Названную причину неисправности и понятное объяснение, что с ней делать. Ничего не меняем без вашего согласия.</p></div>
+      </details>
+      <details class="faq__item reveal">
+        <summary class="faq__q">Можно ли проверить машину перед покупкой?</summary>
+        <div class="faq__a"><p>Да, проверяем автомобиль перед покупкой. Формат и детали уточняйте по телефону.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== контакты ===== -->
+<section class="section section--alt" id="contacts">
+  <div class="container">
+    <span class="section__label">Контакты</span>
+    <h2 class="section__title">Как нас найти</h2>
+
+    <div class="contacts__grid">
+      <ul class="contacts__list reveal">
+        <li class="contacts__item">
+          <span class="contacts__icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div>
+            <p class="contacts__label">Адрес</p>
+            <p class="contacts__value">Екатеринбург, ул. Армавирская, 20, 1 этаж</p>
+          </div>
+        </li>
+        <li class="contacts__item">
+          <span class="contacts__icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <div>
+            <p class="contacts__label">Часы работы</p>
+            <p class="contacts__value mono">пн–пт 10:00–20:00</p>
+            <p class="contacts__hint">Сб–вс 10:00–20:00 — по предварительной записи</p>
+          </div>
+        </li>
+        <li class="contacts__item">
+          <span class="contacts__icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div>
+            <p class="contacts__label">Телефон</p>
+            <p class="contacts__value mono"><a href="tel:+79028758797" data-goal="call_contacts">+7 902 875-87-97</a></p>
+            <p class="contacts__hint">Позвоните — подскажем по симптомам и запишем на удобное время</p>
+          </div>
+        </li>
+        <li class="contacts__item">
+          <span class="contacts__icon" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg></span>
+          <div>
+            <p class="contacts__label">На картах</p>
+            <div class="contacts__maps">
+              <a class="btn btn--ghost" href="https://2gis.ru/ekaterinburg/search/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%2C%20%D0%90%D1%80%D0%BC%D0%B0%D0%B2%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F%2020" target="_blank" rel="noopener" data-goal="map_2gis">Открыть в 2ГИС</a>
+              <a class="btn btn--ghost" href="https://yandex.ru/maps/?text=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%90%D1%80%D0%BC%D0%B0%D0%B2%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F%2020%2C%20%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0" target="_blank" rel="noopener" data-goal="map_yandex">Яндекс.Карты</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="map-placeholder reveal" role="img" aria-label="Схема расположения: Екатеринбург, улица Армавирская, 20">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="300" fill="#F1F4F9"/>
+          <g stroke="#E0E6EF" stroke-width="1">
+            <path d="M0 60H400M0 120H400M0 180H400M0 240H400"/>
+            <path d="M60 0V300M140 0V300M220 0V300M300 0V300"/>
+          </g>
+          <g stroke="#FFFFFF" stroke-width="14" stroke-linecap="round">
+            <path d="M-10 150 L410 130"/>
+            <path d="M200 -10 L215 310"/>
+            <path d="M-10 250 L410 235"/>
+          </g>
+          <g stroke="#D4DCE8" stroke-width="1.5" fill="none">
+            <path d="M-10 150 L410 130"/>
+            <path d="M200 -10 L215 310"/>
+            <path d="M-10 250 L410 235"/>
+          </g>
+          <rect x="60" y="55" width="52" height="38" rx="4" fill="#E4E9F2"/>
+          <rect x="252" y="60" width="60" height="42" rx="4" fill="#E4E9F2"/>
+          <rect x="70" y="195" width="58" height="40" rx="4" fill="#E4E9F2"/>
+          <rect x="265" y="180" width="52" height="36" rx="4" fill="#E4E9F2"/>
+          <polyline points="120,142 168,138 206,140" fill="none" stroke="#1B5BFF" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round"/>
+          <g transform="translate(207,108)">
+            <path d="M0 34 C-13 20 -15 12 -15 6 A15 15 0 1 1 15 6 C15 12 13 20 0 34Z" fill="#1B5BFF"/>
+            <circle cx="0" cy="4" r="6" fill="#fff"/>
+          </g>
+          <text x="207" y="160" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600" fill="#16181D">Армавирская, 20</text>
+        </svg>
+        <span class="map-placeholder__note">Схема · точный маршрут — в 2ГИС</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== финальный CTA ===== -->
+<section class="final" id="call">
+  <div class="container">
+    <h2 class="final__title">Машина ведёт себя странно?</h2>
+    <p class="final__text">Позвоните и опишите симптомы — подскажем, что стоит проверить, и запишем на диагностику.</p>
+    <a class="final__phone" href="tel:+79028758797" data-goal="call_final_number">+7 902 875-87-97</a>
+    <div>
+      <a class="btn btn--light" href="tel:+79028758797" data-goal="call_final">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Позвонить сейчас
+      </a>
+    </div>
+    <p class="final__hours">пн–пт 10:00–20:00 · сб–вс по предварительной записи</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== футер ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year">2026</span> Автосервис «Правильная диагностика», Екатеринбург</span>
+    <span>ул. Армавирская, 20 · <a href="tel:+79028758797" data-goal="call_footer">+7 902 875-87-97</a></span>
+  </div>
+</footer>
+
+<!-- ===== мобильный callbar ===== -->
+<div class="callbar">
+  <a class="btn btn--primary" href="tel:+79028758797" data-goal="call_callbar">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+    Позвонить · +7 902 875-87-97
+  </a>
+</div>
+
+<!-- Яндекс.Метрика: заготовка. Раскомментировать и подставить номер счётчика (XXXXXX) перед продакшеном.
+<script type="text/javascript">
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+  m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],
+  k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+  (window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+  ym(XXXXXX, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/XXXXXX" style="position:absolute;left:-9999px" alt=""></div></noscript>
+-->
+
+<script>
+(function(){
+  "use strict";
+
+  // шапка: состояние после скролла
+  var header = document.getElementById("header");
+  function onScroll(){ header.classList.toggle("is-scrolled", window.scrollY > 8); }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+
+  // появление секций
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var items = document.querySelectorAll(".reveal");
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    items.forEach(function(el){ el.classList.add("is-visible"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) { entry.target.classList.add("is-visible"); io.unobserve(entry.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  // цели Метрики: все элементы с data-goal
+  document.addEventListener("click", function(e){
+    var el = e.target.closest("[data-goal]");
+    if (el && typeof window.ym === "function") {
+      window.ym(window.__ymCounterId || 0, "reachGoal", el.getAttribute("data-goal"));
+    }
+  });
+
+  // год в футере
+  var y = document.getElementById("year");
+  if (y) y.textContent = String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
